@@ -1,0 +1,18 @@
+import {chromium} from 'playwright-core'
+const browser=await chromium.launch({executablePath:process.env.HOME+'/Library/Caches/ms-playwright/chromium_headless_shell-1200/chrome-headless-shell-mac-arm64/chrome-headless-shell',args:['--enable-unsafe-swiftshader']})
+const page=await browser.newPage({viewport:{width:1200,height:790}})
+page.on('pageerror',console.error)
+await page.goto('file://'+process.cwd()+'/index.html')
+await page.getByText('停止连演').click()
+const snap=async name=>{await page.screenshot({path:'/tmp/'+name+'.png'})}
+await page.waitForTimeout(2200)
+await snap('ground')
+await page.mouse.click(970,565)
+await page.waitForTimeout(1350)
+await snap('turn')
+await page.waitForTimeout(3900)
+await snap('tracks')
+await page.getByText('腾空秀').click()
+await page.waitForFunction(()=>parseFloat(document.querySelector('.progress div').style.transform.slice(7))>.17)
+await snap('fly')
+await browser.close()

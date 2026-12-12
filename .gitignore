@@ -1,0 +1,6 @@
+node_modules/
+publish/
+.DS_Store
+.env
+.env.*
+*.log

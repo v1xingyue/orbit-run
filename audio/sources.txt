@@ -1,0 +1,24 @@
+Kenney · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Sci-Fi Sounds https://opengameart.org/content/sci-fi-sounds
+Interface Sounds https://opengameart.org/content/interface-sounds
+Local MP3 name / original OGG name (trimmed, filtered, normalized, faded)
+servo doorOpen_001
+piston doorClose_002
+clank impactMetal_002
+thud impactMetal_000
+jet thrusterFire_002
+hiss thrusterFire_004
+hover spaceEngineSmall_001
+motor engineCircular_002
+roll spaceEngineLow_001
+radio computerNoise_001
+scan forceField_002
+charge spaceEngine_002
+switch switch_004
+tick toggle_002
+brake scratch_002
+alert glitch_002
+cheer confirmation_001
+curious question_002
+lift maximize_004
+drop minimize_003
